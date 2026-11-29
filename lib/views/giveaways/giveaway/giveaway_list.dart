@@ -17,12 +17,11 @@
 
 import 'dart:async';
 
-import 'package:flutter/material.dart';
-
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:html/dom.dart' as dom;
 import 'package:html/parser.dart';
 import 'package:infinite_scroll_pagination/infinite_scroll_pagination.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
 import 'package:snag/common/functions/initialize_notifications.dart';
@@ -101,7 +100,7 @@ class _GiveawayListState extends State<GiveawayList> with WidgetsBindingObserver
           .children[0]
           .children[1]
           .children[1]
-          .children[3]
+          .children[4]
           .getElementsByClassName('giveaway__row-outer-wrap')
           .forEach((element) {
         giveaways.add(parseGiveawayListElement(element: element));

@@ -15,11 +15,10 @@
 // You should have received a copy of the GNU General Public License
 // along with Snag.  If not, see <https://www.gnu.org/licenses/>.
 
-import 'package:flutter/material.dart';
-
-import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:html/parser.dart';
 import 'package:http/http.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:zikzak_inappwebview/zikzak_inappwebview.dart';
 
 import 'package:snag/background_task.dart';
 import 'package:snag/common/functions/cookie_string.dart';

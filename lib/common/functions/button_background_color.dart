@@ -15,7 +15,7 @@
 // You should have received a copy of the GNU General Public License
 // along with Snag.  If not, see <https://www.gnu.org/licenses/>.
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 WidgetStateProperty<Color?> buttonBackgroundColor(BuildContext context) {
   return WidgetStateProperty.all(Theme.of(context).colorScheme.primaryContainer);
