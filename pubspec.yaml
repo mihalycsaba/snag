@@ -16,11 +16,11 @@ publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 # https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
 # In Windows, build-name is used as the major, minor, and patch parts
 # of the product and file versions while build-number is used as the build suffix.
-version: 0.0.18
+version: 0.0.19-pre.01
 
 environment:
   sdk: ^3.5.0
-  flutter: ^3.47.0
+  flutter: ^3.50.1
 
 # Dependencies specify other packages that your package needs in order to work.
 # To automatically upgrade your package dependencies to the latest versions
@@ -35,32 +35,36 @@ dependencies:
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
-  cupertino_icons: ^1.0.9
+  cupertino_icons: ^2.0.0
   http: ^1.6.0
-  html: ^0.15.6
-  infinite_scroll_pagination: ^5.1.1
-  shared_preferences: ^2.5.5
+  html: ^0.15.7
+  infinite_scroll_pagination: ^6.0.0
+  shared_preferences: ^2.5.6
   provider: ^6.1.5+1
-  flutter_local_notifications: ^22.3.0
-  workmanager: ^0.10.7
-  url_launcher: ^6.3.2
+  flutter_local_notifications: ^23.0.4
+  workmanager: ^0.10.10
+  url_launcher: ^6.3.3
   flutter_html: ^3.0.0
-  permission_handler: ^13.0.1
-  flutter_inappwebview: ^6.1.5
-  dynamic_color: ^1.9.0
-  share_plus: ^13.3.0
+  permission_handler: ^13.0.2
+  zikzak_inappwebview: ^6.6.0
+  dynamic_color: ^2.1.0
+  share_plus: ^13.3.1
   flutter_html_table: ^3.0.0
-  objectbox: ^5.3.2
-  objectbox_flutter_libs: ^5.3.2
+  objectbox: ^6.0.0-rc.1
+  objectbox_flutter_libs: ^6.0.0-rc.1
   path_provider: ^2.1.6
   path: ^1.9.1
   humanizer: ^3.0.1
-  go_router: ^17.5.0
+  go_router: ^18.1.4
   font_awesome_flutter: ^11.0.0
-  flutter_svg: ^2.3.0
-  vector_graphics: ^1.2.3
-  package_info_plus: ^10.2.1
-  open_settings_plus: ^0.5.0
+  flutter_svg: ^2.5.1
+  vector_graphics: ^1.3.1
+  package_info_plus: ^10.2.2
+  open_settings_plus: ^0.5.1
+  material_ui: ^1.11.1
+
+dependency_overrides:
+  html: 0.15.6
 
 dev_dependencies:
   flutter_test:
@@ -72,10 +76,10 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^6.0.0
-  build_runner: ^2.15.1
-  objectbox_generator: ^5.3.2
-  dart_pubspec_licenses: ^3.2.0
-  vector_graphics_compiler: ^1.3.0
+  build_runner: ^2.16.2
+  objectbox_generator: ^6.0.0-rc.1
+  dart_pubspec_licenses: ^3.0.12
+  vector_graphics_compiler: ^1.3.7
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec

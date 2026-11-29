@@ -6,6 +6,7 @@ list(APPEND FLUTTER_PLUGIN_LIST
   dynamic_color
   objectbox_flutter_libs
   url_launcher_linux
+  zikzak_inappwebview_linux
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
