@@ -100,7 +100,7 @@ class _GiveawayListState extends State<GiveawayList> with WidgetsBindingObserver
           .children[0]
           .children[1]
           .children[1]
-          .children[4]
+          .children[3]
           .getElementsByClassName('giveaway__row-outer-wrap')
           .forEach((element) {
         giveaways.add(parseGiveawayListElement(element: element));
